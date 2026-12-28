@@ -1,2 +1,5 @@
 # control-bot
-Telegram control bot: /status and manage other Hod177 bots
+
+Telegram commands: `/ping` `/status` `/time` `/help`
+
+Set `ADMIN_IDS` to your numeric Telegram user id(s) so only you can control it.
